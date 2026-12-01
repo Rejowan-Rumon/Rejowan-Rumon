@@ -50,8 +50,8 @@ const rejowan = {
 ### Achievements & Contribution Credit
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.zcy.dev/api?username=Rejowan-Rumon&show_icons=true&theme=transparent&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF&border_color=30363d&count_private=true" alt="GitHub Stats" />
-  <img height="175" src="https://streak-stats.demolab.com?user=Rejowan-Rumon&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border_color=30363d" alt="GitHub Streak" />
+  <img height="175" src="https://github-readme-stats.zcy.dev/api?username=Rejowan-Rumon&show_icons=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF&border_color=30363d&count_private=true" alt="GitHub Stats" />
+  <img height="175" src="https://streak-stats.demolab.com?user=Rejowan-Rumon&background=0d1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border=30363d" alt="GitHub Streak" />
 </div>
 
 <br/>
