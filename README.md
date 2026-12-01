@@ -5,11 +5,9 @@
 
   <br/>
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://linkedin.com/in/rejowan-ferdous-khan)
-  [![X](https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Rejowan07)
-  [![Facebook](https://img.shields.io/badge/Facebook-161b22?style=for-the-badge&logo=facebook&logoColor=58A6FF)](https://www.facebook.com/rejowanferdous.khan)
-  [![Instagram](https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/__rej_1__)
-  ![Profile Views](https://komarev.com/ghpvc/?username=Rejowan-Rumon&label=Views&color=161b22&style=for-the-badge)
+  <a href="https://linkedin.com/in/rejowan-ferdous-khan">LinkedIn</a> &nbsp;&bull;&nbsp;
+  <a href="https://www.facebook.com/rejowanferdous.khan">Facebook</a> &nbsp;&bull;&nbsp;
+  <a href="https://www.instagram.com/__rej_1__">Instagram</a>
 </div>
 
 ---
