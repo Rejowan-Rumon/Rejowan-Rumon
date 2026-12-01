@@ -16,10 +16,17 @@
 
 ```ts
 const rejowan = {
-  study: "B.Sc. CSE @ Feni University (BD)",
-  craft: "AI-Native Full-Stack, Desktop, Linux & ESP32",
-  stack: ["Antigravity", "Claude Code", "Codex", "OpenCode"],
-  motto: "Decompose → Orchestrate → Ship fast."
+  education: "B.Sc. in Computer Science & Engineering @ Feni University",
+  location: "Bangladesh",
+  approach: "Vibe Coding (AI-Native Engineering)",
+  aiAgents: ["Antigravity", "Claude Code", "Codex", "OpenCode"],
+  focusAreas: [
+    "Full-Stack Web & Cross-Platform Desktop Apps",
+    "E-Commerce & Workflow Automation",
+    "Self-Hosted Linux Servers & Local AI",
+    "IoT & Embedded Hardware (ESP32)"
+  ],
+  philosophy: "Decompose the problem, orchestrate AI agents, ship working systems fast."
 } as const;
 ```
 
