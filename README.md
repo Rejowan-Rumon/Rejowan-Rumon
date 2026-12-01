@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=180&section=header&text=Rejowan%20Ferdous%20Khan&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=CSE%20Undergrad%20%E2%80%A2%20Full-Stack%20Builder%20%E2%80%A2%20Vibe%20Coder&descAlignY=62&descSize=15&descColor=8b949e" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=220&section=header&text=Rejowan%20Ferdous%20Khan&fontSize=36&fontColor=ffffff&fontAlignY=34&desc=CSE%20Undergrad%20%E2%80%A2%20Full-Stack%20Builder%20%E2%80%A2%20Vibe%20Coder&descAlignY=55&descSize=15&descColor=c9d1d9" alt="Header Banner" />
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Software+with+Vibe+Coding+%26+AI+Agents;Full-Stack+Web%2C+Desktop+%26+Edge+AI+Systems;Architecture+First+%E2%86%92+Rapid+AI-Assisted+Shipping" alt="Typing SVG" />
 
