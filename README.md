@@ -19,7 +19,7 @@ const rejowan = {
   education: "B.Sc. in Computer Science & Engineering @ Feni University",
   location: "Bangladesh",
   approach: "Vibe Coding (AI-Native Engineering)",
-  aiAgents: ["Google Antigravity", "Claude Code", "OpenCode"],
+  aiAgents: ["Google Antigravity", "Claude Code", "Codex", "OpenCode"],
   versionControl: "Git & GitHub",
   mlPlatform: "Kaggle",
   focusAreas: [
@@ -39,10 +39,11 @@ const rejowan = {
 <div align="center">
   <img src="https://skillicons.dev/icons?i=rust,go,py,cpp,ts,js,html,css,tailwind,react,nextjs,nodejs,express,electron,vite,mongodb,mysql,firebase,cloudflare,linux,docker,bash,git,github,vscode,postman,figma&theme=dark&perline=9" alt="Tech Stack" />
   <br/><br/>
-  <img src="https://img.shields.io/badge/Google_Antigravity-161b22?style=for-the-badge&logo=google&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Claude_Code-161b22?style=for-the-badge&logo=claude&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/OpenCode-161b22?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kaggle-161b22?style=for-the-badge&logo=kaggle&logoColor=58A6FF" />
+  <img src="https://img.shields.io/badge/Google_Antigravity-161b22?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_Code-161b22?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Codex-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMi4yOCA5LjgyYTUuOTggNS45OCAwIDAgMC0uNTItNC45MSA2LjA1IDYuMDUgMCAwIDAtNi41MS0yLjlBNi4wNyA2LjA3IDAgMCAwIDQuOTggNC4xOGE1Ljk4IDUuOTggMCAwIDAtNCAyLjkgNi4wNSA2LjA1IDAgMCAwIC43NCA3LjEgNS45OCA1Ljk4IDAgMCAwIC41MSA0LjkxIDYuMDUgNi4wNSAwIDAgMCA2LjUxIDIuOUE1Ljk4IDUuOTggMCAwIDAgMTMuMjYgMjRhNi4wNiA2LjA2IDAgMCAwIDUuNzctNC4yMSA1Ljk5IDUuOTkgMCAwIDAgNC0yLjkgNi4wNiA2LjA2IDAgMCAwLS43NS03LjA3em0tOS4wMiAxMi42MWE0LjQ4IDQuNDggMCAwIDEtMi44OC0xLjA0bC4xNC0uMDggNC43OC0yLjc2YS44LjggMCAwIDAgLjM5LS42OHYtNi43NGwyLjAyIDEuMTdhLjA3LjA3IDAgMCAxIC4wNC4wNXY1LjU4YTQuNSA0LjUgMCAwIDEtNC40OSA0LjV6bS05LjY2LTQuMTNhNC40NyA0LjQ3IDAgMCAxLS41NC0zLjAxbC4xNC4wOCA0Ljc4IDIuNzZhLjc3Ljc3IDAgMCAwIC43OCAwbDUuODQtMy4zN3YyLjMzYS4wOC4wOCAwIDAgMS0uMDMuMDZMOS43NCAxOS45NWE0LjUgNC41IDAgMCAxLTYuMTQtMS42NXpNMi4zNCA3LjlhNC40OSA0LjQ5IDAgMCAxIDIuMzctMS45N1YxMS42YS43Ny43NyAwIDAgMCAuMzkuNjhsNS44MSAzLjM1LTIuMDIgMS4xN2EuMDguMDggMCAwIDEtLjA3IDBMNCAxNC4wMUE0LjUgNC41IDAgMCAxIDIuMzQgNy45em0xNi42IDMuODZMMTMuMSA4LjM2bDIuMDItMS4xNmEuMDguMDggMCAwIDEgLjA3IDBsNC44MyAyLjc5YTQuNDkgNC40OSAwIDAgMS0uNjggOC4xdi01LjY3YS43OS43OSAwIDAgMC0uNC0uNjZ6bTIuMDEtMy4wMi0uMTQtLjA5LTQuNzctMi43OGEuNzguNzggMCAwIDAtLjc5IDBMOS40MSA5LjIzVjYuOWEuMDcuMDcgMCAwIDEgLjAzLS4wNmw0LjgzLTIuNzlhNC41IDQuNSAwIDAgMSA2LjY4IDQuNjZ6TTguMzEgMTIuODZsTIuMDItMS4xNmEuMDguMDggMCAwIDEtLjA0LS4wNlY2LjA3YTQuNSA0LjUgMCAwIDEgNy4zOC0zLjQ1bC0uMTQuMDgtNC43OCAyLjc2YS44LjggMCAwIDAtLjQuNjh6bTEuMS0yLjM3IDIuNi0xLjUgMi42IDEuNXYzbC0yLjYgMS41LTIuNi0xLjV6Ii8%2BPC9zdmc%2B" />
+  <img src="https://img.shields.io/badge/OpenCode-161b22?style=for-the-badge&logo=opencode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kaggle-161b22?style=for-the-badge&logo=kaggle&logoColor=white" />
   <img src="https://img.shields.io/badge/ESP32_IoT-161b22?style=for-the-badge&logo=espressif&logoColor=white" />
 </div>
 
