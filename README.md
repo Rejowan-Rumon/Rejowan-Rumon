@@ -1,9 +1,7 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=180&section=header&text=Rejowan%20Ferdous%20Khan&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=CSE%20Undergrad%20%E2%80%A2%20Full-Stack%20Builder%20%E2%80%A2%20Vibe%20Coder&descAlignY=62&descSize=15&descColor=8b949e" alt="Header Banner" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Software+with+Vibe+Coding+%26+AI+Agents;Full-Stack+Web%2C+Desktop+%26+Edge+AI+Systems;Architecture+First+%E2%86%92+Rapid+AI-Assisted+Shipping" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Software+with+Vibe+Coding+%26+AI+Agents;Full-Stack+Web%2C+Desktop+%26+Edge+AI+Systems;Architecture+First+%E2%86%92+Rapid+AI-Assisted+Shipping" alt="Typing SVG" />
 
   <br/>
 
@@ -55,14 +53,14 @@ const rejowan = {
 ### Achievements & Contribution Credit
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Rejowan-Rumon&show_icons=true&theme=transparent&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF&border_color=30363d&count_private=true" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.zcy.dev/api?username=Rejowan-Rumon&show_icons=true&theme=transparent&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF&border_color=30363d&count_private=true" alt="GitHub Stats" />
   <img height="175" src="https://streak-stats.demolab.com?user=Rejowan-Rumon&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border_color=30363d" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rejowan-Rumon&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=false&custom_title=30-Day%20Contribution%20Activity" alt="Contribution Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rejowan-Rumon&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=false&border_color=30363d&custom_title=30-Day%20Contribution%20Activity" alt="Contribution Activity Graph" />
 </div>
 
 <div align="center">
