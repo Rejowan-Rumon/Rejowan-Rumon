@@ -1,0 +1,46 @@
+name: Sync Social Links
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update README social links from GitHub profile
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+
+          data = json.loads(urllib.request.urlopen("https://api.github.com/users/Rejowan-Rumon/social_accounts").read())
+          urls = {item["provider"]: item["url"] for item in data}
+
+          badges = [
+              ("LinkedIn", urls.get("linkedin")),
+              ("Facebook", urls.get("facebook")),
+              ("Instagram", urls.get("instagram")),
+          ]
+          lines = [
+              f"  [![{label}](https://img.shields.io/badge/{label}-161b22?style=for-the-badge)]({url})"
+              for label, url in badges if url
+          ]
+          block = "<!-- SOCIAL:START -->\n" + "\n".join(lines) + "\n  <!-- SOCIAL:END -->"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              readme = f.read()
+
+          updated = re.sub(r"<!-- SOCIAL:START -->.*?<!-- SOCIAL:END -->", block, readme, flags=re.S)
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          PY
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet README.md || (git add README.md && git commit -m "chore: sync social links from profile" && git push)
