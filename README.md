@@ -5,9 +5,9 @@
 
   <br/>
 
-  <a href="https://linkedin.com/in/rejowan-ferdous-khan">LinkedIn</a> &nbsp;&bull;&nbsp;
-  <a href="https://www.facebook.com/rejowanferdous.khan">Facebook</a> &nbsp;&bull;&nbsp;
-  <a href="https://www.instagram.com/__rej_1__">Instagram</a>
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge)](https://linkedin.com/in/rejowan-ferdous-khan)
+  [![Facebook](https://img.shields.io/badge/Facebook-161b22?style=for-the-badge)](https://www.facebook.com/rejowanferdous.khan)
+  [![Instagram](https://img.shields.io/badge/Instagram-161b22?style=for-the-badge)](https://www.instagram.com/__rej_1__)
 </div>
 
 ---
