@@ -7,7 +7,7 @@
 
   <!-- SOCIAL:START -->
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge)](https://linkedin.com/in/rejowan-ferdous-khan)
-  [![Facebook](https://img.shields.io/badge/Facebook-161b22?style=for-the-badge)](https://www.facebook.com/rejowanferdous.khan)
+  [![Facebook](https://img.shields.io/badge/Facebook-161b22?style=for-the-badge)](https://www.facebook.com/rejowanferdouskhan)
   [![Instagram](https://img.shields.io/badge/Instagram-161b22?style=for-the-badge)](https://www.instagram.com/rejowan.exe)
   <!-- SOCIAL:END -->
 </div>
