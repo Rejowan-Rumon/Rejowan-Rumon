@@ -2,24 +2,57 @@ name: Sync Social Links
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "23 */6 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: sync-social-links
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Update README social links from GitHub profile
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'PY'
-          import json, re, urllib.request
+          import json, os, re, sys, urllib.request
 
-          data = json.loads(urllib.request.urlopen("https://api.github.com/users/Rejowan-Rumon/social_accounts").read())
-          urls = {item["provider"]: item["url"] for item in data}
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "User-Agent": "Rejowan-Rumon-social-sync",
+          }
+          if os.environ.get("GH_TOKEN"):
+              headers["Authorization"] = f"Bearer {os.environ['GH_TOKEN']}"
+
+          req = urllib.request.Request(
+              "https://api.github.com/users/Rejowan-Rumon/social_accounts",
+              headers=headers,
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              data = json.loads(resp.read().decode("utf-8"))
+
+          if not isinstance(data, list):
+              sys.exit(f"Unexpected API response: {data}")
+
+          urls = {}
+          for item in data:
+              provider = (item.get("provider") or "").lower()
+              url = (item.get("url") or "").strip()
+              if not url:
+                  continue
+              if provider in ("linkedin", "facebook", "instagram"):
+                  urls[provider] = url
+              else:
+                  for key in ("linkedin", "facebook", "instagram"):
+                      if f"{key}.com" in url.lower() and key not in urls:
+                          urls[key] = url
 
           badges = [
               ("LinkedIn", urls.get("linkedin")),
@@ -30,17 +63,35 @@ jobs:
               f"  [![{label}](https://img.shields.io/badge/{label}-161b22?style=for-the-badge)]({url})"
               for label, url in badges if url
           ]
+          if not lines:
+              sys.exit("No matching social links found; refusing to clear README.")
+
           block = "<!-- SOCIAL:START -->\n" + "\n".join(lines) + "\n  <!-- SOCIAL:END -->"
 
           with open("README.md", "r", encoding="utf-8") as f:
               readme = f.read()
 
-          updated = re.sub(r"<!-- SOCIAL:START -->.*?<!-- SOCIAL:END -->", block, readme, flags=re.S)
+          updated, count = re.subn(
+              r"<!-- SOCIAL:START -->.*?<!-- SOCIAL:END -->",
+              lambda _: block,
+              readme,
+              flags=re.S,
+          )
+          if count != 1:
+              sys.exit(f"Expected 1 SOCIAL marker block in README.md, found {count}")
+
           with open("README.md", "w", encoding="utf-8") as f:
               f.write(updated)
           PY
       - name: Commit changes
         run: |
+          if git diff --quiet README.md; then
+            echo "Social links already up to date."
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git diff --quiet README.md || (git add README.md && git commit -m "chore: sync social links from profile" && git push)
+          git add README.md
+          git commit -m "chore: sync social links from profile"
+          git pull --rebase origin main
+          git push origin main
