@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
       - name: Update README social links from GitHub profile
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
